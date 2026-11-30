@@ -14,7 +14,7 @@ const ENCABEZADOS = ['Fecha', 'Código', 'Tarjeta', 'Nombre', 'Asiste'];
 // Último día para confirmar (inclusive), en la zona horaria del proyecto de
 // Apps Script. Debe coincidir con RSVP_CIERRE de js/script.js; la página ya
 // bloquea los checks, pero esto evita que se envíe saltándose la página.
-const ULTIMO_DIA = '2026-11-30';
+const ULTIMO_DIA = '2026-12-06';
 
 function doPost(e) {
   try {

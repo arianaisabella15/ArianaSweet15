@@ -2,9 +2,9 @@
 // confirmaciones en Google Sheets (ver tools/apps-script/README.md)
 const RSVP_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyXElpsz4fKecCzJGUZs4wgJ4sYw049-mNhwFp9oTkjy68CIJMUunnQsG4i08LHNxU/exec';
 
-// Último día para confirmar: 30 de noviembre. Desde el 1 de diciembre a las
-// 00:00 (hora local) los checks y el botón quedan deshabilitados
-const RSVP_CIERRE = new Date('2026-12-01T00:00:00');
+// Último día para confirmar: 6 de diciembre. Desde el 7 a las 00:00 (hora
+// local) los checks y el botón quedan deshabilitados
+const RSVP_CIERRE = new Date('2026-12-07T00:00:00');
 
 // Countdown — set your target date/time here
 const target = new Date('2026-12-30T19:00:00');
