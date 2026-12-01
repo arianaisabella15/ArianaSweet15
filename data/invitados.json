@@ -475,5 +475,24 @@
     "invitados": [
       "FRANCISCO CHACON"
     ]
+  },
+  "889e5a887b": {
+    "nombre": "FAMILIA PÉREZ TORRADO",
+    "pases": 3,
+    "invitados": [
+      "JOSÉ PÉREZ",
+      "PAOLA TORRADO",
+      "GERÓNIMO PÉREZ"
+    ]
+  },
+  "7e5bc334ea": {
+    "nombre": "FAMILIA CLAVIJO ARANGUREN",
+    "pases": 4,
+    "invitados": [
+      "CARLIS ARANGUREN",
+      "JUAN CLAVIJO",
+      "ALEJANDRO CLAVIJO",
+      "JEAN PIERO CLAVIJO"
+    ]
   }
 }
